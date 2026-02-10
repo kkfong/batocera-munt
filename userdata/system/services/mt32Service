@@ -2,7 +2,7 @@
 
 function mt32Start()
 {
-    /userdata/bios/mt32d -f /userdata/bios/scummvm/extra/ -o 2
+    /userdata/bios/mt32d -g 4.0 -f /userdata/bios/scummvm/extra/ -o 2
 }
 
 function mt32Stop()
