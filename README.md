@@ -116,6 +116,8 @@ Now its time to copy the 2 files in this repo into your batocera system
 
 Make sure both file's permission is at least 555 (r-xr-xr-x)
 
+To not duplicate file, I am configuring mt32d to pickup MT32 ROM from Scummvm BIOS path.  You are welcome to change this path in mt32Service that will work for your setup
+
 
 
 Now we need to enable this new custom service in batocera
